@@ -39,6 +39,29 @@ Don't confuse Service account clients *(has no secret)* with application-type cl
     - Credentials (create OAuth ID as Web App, named: MyProj OAUTH SMTP Out)
     - Copy credentials into code
 
-
-
+## My PHPMailer Setup
+```
+    static function setupMailer(stdClass $mailInfo) {
+        $mailer = self::getMailer();
+        
+        if (CLNT_SMTP_AUTH_TYPE == 'XOAUTH2') {
+            // @see examples/gmail_xoauth.phps
+            
+            $mailer->SMTPDebug = (acapApp::isDevUser() ? 2 : 0);
+            $mailer->Debugoutput = 'html';
+            $mailer->IsSMTP();
+            $mailer->Host = CLNT_SMTP_HOST_SERVER;
+            $mailer->Port = CLNT_SMTP_HOST_PORT;
+            $mailer->AuthType = CLNT_SMTP_AUTH_TYPE;
+            $mailer->oauthUserEmail = CLNT_SMTP_OAUTH_USER_EMAIL;
+            $mailer->oauthClientId = CLNT_SMTP_USERNAME;
+            $mailer->oauthClientSecret = CLNT_SMTP_PASSWD;
+            $mailer->oauthRefreshToken = CLNT_SMTP_OAUTH_REFRESH_TOKEN;
+            
+            $mailer->SMTPSecure = 'tls';
+            $mailer->SMTPAuth = true;
+        } else {
+          // do another kind of setup
+        }
+```
 -tbc-
