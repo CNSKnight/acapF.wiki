@@ -40,6 +40,13 @@ Don't confuse Service account clients *(has no secret)* with application-type cl
     - Copy credentials into code
 
 ## My PHPMailer Setup
+
+This second snippet below features acapF Setups™ constants defined with these example values:
+
+```
+-tbc-
+```
+
 ```
     static function setupMailer(stdClass $mailInfo) {
         $mailer = self::getMailer();
