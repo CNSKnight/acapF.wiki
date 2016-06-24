@@ -13,4 +13,6 @@ Each user then has several account *alias's* - based on one or more of the domai
 
 | tbc | tbc | tbc | tbc |
 
-While email generally is not on the service list of my "wheelhouse", I've had a system for some time for mailing out from my websites built in acapF. It was a good system where a visitor would get an east-to-reply-to email sent to them from the website admin, and the website admin account would get an easy-to-reply-to email coming from the visitor. All good until moving to Google for Work Gmail accounts AND then Gmail rolling up onto [XOAUTH2](https://developers.google.com/gmail/xoauth2_protocol). Basically with the Gmail API and this protocol, every mail needs to **come from a registered gmail user (or alias)**
+While email generally is not on the service list of my "wheelhouse", I've had a system for some time for mailing out from my websites built in acapF. It was a good system where a visitor would get an east-to-reply-to email sent to them from the website admin, and the website admin account would get an easy-to-reply-to email coming from the visitor. All good until moving to Google for Work Gmail accounts AND then Gmail rolling up onto [XOAUTH2](https://developers.google.com/gmail/xoauth2_protocol). Basically with the Gmail API and this protocol, every mail needs to **come from a registered gmail user (or alias)**. The net is I now get two mails in my **sent** folder? More on this later.
+
+
