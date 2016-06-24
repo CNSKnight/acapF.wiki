@@ -19,5 +19,6 @@ While email generally is not on the service list of my "wheelhouse", I've had a 
 
 This tut will draw heavily from [Using Gmail with XOAUTH2](https://github.com/PHPMailer/PHPMailer/wiki/Using-Gmail-with-XOAUTH2) which I followed to work out this configuration setup, but a number of points were different due to developer console changes or just plain confusing in a Google for Work accounts context. Another PHPMailer tut [Gmail XOAUTH2 Using Google API Client](https://github.com/PHPMailer/PHPMailer/wiki/Gmail-XOAUTH2-Using-Google-API-Client) exist with an alternate library stup for accessing the *reset token*. Use them in concert with this, which will focus on a GFW workflow with the League Provider libraries.
 
-Start with a new or existing Google API *Project*. [Read this!](https://developers.google.com/identity/sign-in/web/devconsole-project) to understand why and how and whether/when you need a *new* project.
+Start with a new or existing Google API **Project**. [Read this!](https://developers.google.com/identity/sign-in/web/devconsole-project) to understand why and how and whether/when you need a **new** project.
+
 -tbc-
