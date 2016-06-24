@@ -29,5 +29,5 @@ Don't confuse the **Service Account ID** *(loooong@email.address)* with the **OA
 Don't confuse Service account clients *(has no secret)* with application-type client *(has ID and Secret)*. 
 
 Project > Service Account > (ignore IAM)
-API > 
+API Manager > Gmail API (enable) > Credentials 
 -tbc-
