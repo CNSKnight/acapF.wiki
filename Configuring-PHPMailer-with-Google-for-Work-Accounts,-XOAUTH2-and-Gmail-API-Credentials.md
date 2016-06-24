@@ -22,6 +22,8 @@ This tut will draw heavily from [Using Gmail with XOAUTH2](https://github.com/PH
 Start with a new or existing Google API **Project**. [Read this!](https://developers.google.com/identity/sign-in/web/devconsole-project) to understand why and how and whether/when you need a **new** project.
 
 ## Notes
+Use a browser with all but the Google Developer Account **OR** only the GFW Admin Account logged in.  Things will quickly become frustrating with multiple Google accounts authenticated in the same browser.
+
 Don't confuse the **Service Account ID** *(loooong@email.address)* with the **OAuth 2.0 client IDs** *(numeric string)*. The Service Account ID will not be used.
 
 Don't confuse Service account clients *(has no secret)* with application-type client *(has ID and Secret)*. 
