@@ -63,5 +63,7 @@ Don't confuse Service account clients *(has no secret)* with application-type cl
         } else {
           // do another kind of setup
         }
+    // continue addressing and sending message
+    }
 ```
 -tbc-
