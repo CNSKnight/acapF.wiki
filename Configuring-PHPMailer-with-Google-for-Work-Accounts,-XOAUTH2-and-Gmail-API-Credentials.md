@@ -29,15 +29,15 @@ Don't confuse the **Service Account ID** *(loooong@email.address)* with the **OA
 Don't confuse Service account clients *(has no secret)* with application-type client *(has ID and Secret)*. 
 
 - Dagwood menu on upper left
--- IAM and ADMIN
---- Project (create or use existing from drop-down on upper right)
--- Nothing else to do here
+  - IAM and ADMIN
+    - Project (create or use existing from drop-down on upper right)
+  - Nothing else to do here
 
 - Dagwood menu on upper left
--- API Manager
---- Gmail API (enable this and others APIs as needed)
---- Credentials (create OAuth ID as Web App, named: MyProj OAUTH SMTP Out)
---- Copy credentials into code
+  - API Manager
+    - Gmail API (enable this and others APIs as needed)
+    - Credentials (create OAuth ID as Web App, named: MyProj OAUTH SMTP Out)
+    - Copy credentials into code
 
 
 
