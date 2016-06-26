@@ -76,7 +76,7 @@ This second snippet below features acapF Setups™ constants defined with these 
     }
 ```
 
-current update - some request to internal (to GFW accounts) failing if sent from the To: and From: are the same
+current update - some request to internal (to GFW accounts) failing if the To: and From: are the same
 ...working on it
 
 -tbc-
